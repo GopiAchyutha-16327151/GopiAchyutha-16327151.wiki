@@ -13,6 +13,7 @@ Design/Implementation :
    from nltk.tokenize import word_tokenize----divide the sentences into tokens
    from nltk.probability import FreqDist--to get frequency
    import matplotlib.pyplot as plt--to plot the data!
+![](https://github.com/GopiAchyutha-16327151/GopiAchyutha-16327151/blob/main/Screenshots/library%20import.PNG?raw=true)
 2)Next we will mount our google drive on the colab run the code below and follow the instructions the G drive will be mounted on drive -> MyDrive
   from google.colab import drive
   drive.mount('/content/drive')
