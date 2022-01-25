@@ -67,6 +67,8 @@ print(fdist4)
 D. Screenshots of code and Data analysis tasks
 ![](https://github.com/GopiAchyutha-16327151/GopiAchyutha-16327151/blob/main/Screenshots/3%20codes%20snippets%20of%20pop%2Ckeys%2Citems.PNG)
 
-
+F. Conclusion :
+1) In this ICP I have learned how to read the data from drive and make the sentences into words and perform operation on it.
+2) Uploading screenshots and creating youtube video 
 
 
